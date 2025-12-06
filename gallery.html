@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubytovna Starý důl | Bezpečné ubytování ve Zbůchu u Plzně</title>
+    <link rel="icon" href="Picture/ikona_ubytovna.png" type="image/x-icon">
+    <link rel="icon" href="Picture/ikona_ubytovna.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="Picture/ikona_ubytovna.png">
+    <link rel="manifest" href="site.webmanifest">   
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="Picture/logo-ubytovna-stary-dul.jpeg" alt="Logo Ubytovna Starý důl - Levné ubytování ve Zbůchu" class="responsive-img">
+                    <h1>Ubytovna Starý důl</h1>
+                </a>
+            </div>
+            <nav class="navbar">
+                <div class="logo"></div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Úvod</a></li>
+                    <li><a href="accomodation.html">Ubytování</a></li>
+                    <li><a href="prices.html">Ceník</a></li>
+                    <li><a href="gallery.html">Fotogalerie</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+            <script>
+                const hamburger = document.getElementById('hamburger');
+                const navLinks = document.getElementById('nav-links');
+                
+                hamburger.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+
+                // Close menu if clicked outside
+                document.addEventListener("click", (event) => {
+                const isClickInsideMenu = navLinks.contains(event.target);
+                const isClickOnHamburger = hamburger.contains(event.target);
+
+                if (!isClickInsideMenu && !isClickOnHamburger) {
+                navLinks.classList.remove("active");
+                 }
+                });
+            </script>
+        </div>
+    </header>
+    <div id="ukazka-carouselu" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="0" class="active"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="1"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="2"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="3"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="4"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="5"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="6"></button>
+           <button type="button" data-bs-target="#ukazka-carouselu" data-bs-slide-to="7"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <h3>Pokoj</h3>
+                <img src="Picture/pokoja.jpg" class="d-block w-100" alt="Pokoj">
+            </div>
+            <div class="carousel-item">
+                <h3>Pokoj</h3>
+                <img src="Picture/pokojb.jpg" class="d-block w-100" alt="Pokoj">
+            </div>
+            <div class="carousel-item">
+                <h3>Pokoj</h3>
+                <img src="Picture/pokojc.jpg" class="d-block w-100" alt="Pokoj">
+            </div>
+             <div class="carousel-item">
+                <h3>Pokoj</h3>
+                <img src="Picture/pokojd.jpg" class="d-block w-100" alt="Pokoj">
+            </div>
+            <div class="carousel-item">
+                <h3>Koupelna</h3>
+                <img src="Picture/koupelna.jpg" class="d-block w-100" alt="Koupelna">
+            </div>
+            <div class="carousel-item">
+                <h3>Kuchyně</h3>
+                <img src="Picture/kuchyn.jpg" class="d-block w-100" alt="Kuchyně">
+            </div>
+            <div class="carousel-item">
+                <h3>Pračky a ledničky</h3>
+                <img src="Picture/pracka_lednice.jpg" class="d-block w-100" alt="Pračky a ledničky">
+            </div>
+            <div class="carousel-item">
+                <h3>Chodba</h3>
+                <img src="Picture/chodba.jpg" class="d-block w-100" alt="Chodba">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#ukazka-carouselu" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Předchozí</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#ukazka-carouselu" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Další</span>
+        </button>
+    </div>
+    <footer>
+        <section class="kontakty">
+            <h2>Máte dotaz? Jsme tu pro Vás!</br> KONTAKY:</h2>
+            <div class="kontakty">
+                <a href="mailto:Davelopersro@seznam.cz">
+                    <i class="fas fa-envelope"></i> PRO AGENTURY:</br> Davelopersro@seznam.cz
+                </a>
+                <a href="tel:+420 731 823 088">
+                    <i class="fas fa-phone"></i> PRO UBYTOVANÉ:</br> +420 724 588 388 
+                </a>
+                <a href="tel:+420 734 302 250">
+                    <i class="fas fa-phone"></i> УКРАЇНСЬКИЙ ТЕЛЕФОН:</br> +420 724 588 388 
+                </a>
+                <a href="https://mapy.cz/zakladni?q=star%C3%BD%20d%C5%AFl588&source=addr&id=13985341&ds=1&x=13.2106306&y=49.6706868&z=17" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i> Zbůch, Česká republika
+                </a>
+                <!--
+                <a href="https://www.pracenadzlato.cz/" target="_blank">    
+                    <p><i class="fa-solid fa-building"></i> Práce nad zlato (pracovní agentura)
+                </a> -->   
+                <p class="footer-note">© 2024 Ubytovna Starý důl | Všechna práva vyhrazena | Pechy Website ®</p>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ubytovna Starý důl nabízí cenově dostupné a čisté ubytování ve Zbůchu, jen pár minut od Plzně. Pokoje od 300 Kč za noc.">
+    <meta name="keywords" content="гуртожиток, дешеве житло, проживання в Zbůch, розміщення поблизу Пльзень,проживання для працівників, ubytovna, levné ubytování, ubytování ve Zbůchu, ubytování u Plzně, ubytování pro pracovníky, ubytování pro firmy, ubytování pro studenty, ubytování pro turisty">
+    <title>Ubytovna Starý důl | Bezpečné ubytování ve Zbůchu u Plzně</title>
+    <!-- Strukturovaná data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LodgingBusiness",
+      "name": "Ubytovna Starý důl",
+      "description": "Bezpečné ubytování ve Zbůchu",
+      "image": "https://www.ubytovnastarydul.cz/Picture/uvod_budova.jpg", 
+      "priceRange": "200-300 CZK",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Starý důl 588",
+        "addressLocality": "Zbůch",
+        "postalCode": "330 22",
+        "addressCountry": "CZ"
+      },
+      "telephone": "+420 724 588 388",
+      "url": "https://www.ubytovnastarydul.cz" 
+    }
+    </script>
+    
+    <link rel="icon" href="Picture/ikona_ubytovna.png" type="image/x-icon">
+    <link rel="icon" href="Picture/ikona_ubytovna.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="Picture/ikona_ubytovna.png">
+    <!-- <link rel="manifest" href="site.webmanifest">     ??? -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="Picture/logo-ubytovna-stary-dul.jpeg" alt="Logo Ubytovna Starý důl - Levné ubytování ve Zbůchu" class="responsive-img">
+                    <h1>Ubytovna Starý důl</h1>
+                </a>
+            </div>
+            <nav class="navbar">
+                <div class="logo"></div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Úvod</a></li>
+                    <li><a href="accomodation.html">Ubytování</a></li>
+                    <li><a href="prices.html">Ceník</a></li>
+                    <li><a href="gallery.html">Fotogalerie</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        
+            <script>
+                const hamburger = document.getElementById('hamburger');
+                const navLinks = document.getElementById('nav-links');
+        
+                hamburger.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+
+                // Close menu if clicked outside
+                document.addEventListener("click", (event) => {
+                const isClickInsideMenu = navLinks.contains(event.target);
+                const isClickOnHamburger = hamburger.contains(event.target);
+
+                if (!isClickInsideMenu && !isClickOnHamburger) {
+                navLinks.classList.remove("active");
+                 }
+                });
+            </script>    
+           
+        </div>
+    </header>
+    <section class="index">
+        <h1>Vítejte v Ubytovně Starý důl</h1>
+        <p>Poskytujeme komfortní ubytování za přijatelné ceny s důrazem na bezpečnost a lidský přístup. Ideální pro pracovní agentury nebo dělníky.</p>
+        <img src="Picture/uvod_budova.jpg" alt="Ubytovna" class="responsive-img">
+        <h3>Moje jméno je David Pecháček a jsem majitelem této ubytovny</h3>
+        <p>Vize tohoto zařízení je velice prostá a jsem přesvědčený, že i na ubytovnách bydlí slušní lidé, proto jsem vytvořil koncept Bezpečné ubytovny. Nelíbil se mi pohled na některá zařízení tohoto typu, kde slušní lidé musejí chodit po znečištěných a páchnoucích chodbách, sdílet pokoje se šváby a časté návštěvy policie. Chápu, že z různých důvodů nemohou, nebo nechtějí bydlet ve standardních bytech. Přesně pro tyto lidi je mé zařízení určené. Chci, aby se nebáli jít domů. Chci, aby po práci měli klid a nemuseli poslouchat křik a rvačky ostatních. Toto se zde nestane, kvůli jednotlivcům, nenechám terorizovat většinu. Chováme se prostě lidsky.</p>
+        <div class="button-container">
+            <a href="prices.html" class="btn-cenik">Ceník</a>
+        </div>
+        
+        <div class="sluzby">
+            <div class="sluzba">
+                <i class="fas fa-bed"></i>
+                <h3>Pohodlí</h3>
+                <p>Moderní vybavení pro Váš komfort.</p>
+            </div>
+            <div class="sluzba">
+                <i class="fas fa-wifi"></i>
+                <h3>WiFi zdarma</h3>
+                <p>Rychlý a bezplatný internet v celém objektu.</p>
+            </div>
+            <div class="sluzba">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>Nízké ceny</h3>
+                <p>Kvalitní služby za dostupné ceny.</p>
+            </div>
+    </section>
+    <footer>
+        <section class="kontakty">
+            <h2>Máte dotaz? Jsme tu pro Vás!</br> KONTAKY:</h2>
+            <div class="kontakty">
+                <a href="mailto:Davelopersro@seznam.cz">
+                    <i class="fas fa-envelope"></i> PRO AGENTURY:</br> Davelopersro@seznam.cz
+                </a>
+                <a href="tel:+420 731 823 088">
+                    <i class="fas fa-phone"></i> PRO UBYTOVANÉ:</br> +420 724 588 388 
+                </a>
+                <a href="tel:+420 734 302 250">
+                    <i class="fas fa-phone"></i> УКРАЇНСЬКИЙ ТЕЛЕФОН:</br> +420 724 588 388 
+                </a>
+                <a href="https://mapy.cz/zakladni?q=star%C3%BD%20d%C5%AFl588&source=addr&id=13985341&ds=1&x=13.2106306&y=49.6706868&z=17" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i> Zbůch, Česká republika
+                </a>
+                <!--
+                <a href="https://www.pracenadzlato.cz/" target="_blank">    
+                    <p><i class="fa-solid fa-building"></i> Práce nad zlato (pracovní agentura)
+                </a> -->   
+                <p class="footer-note">© 2024 Ubytovna Starý důl | Všechna práva vyhrazena | Pechy Website ®</p>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>
